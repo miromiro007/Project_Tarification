@@ -1,0 +1,11 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\API",
+    "\\API\\Extension",
+    "\\Application\\Features\\TestFeature\\Dtos",
+    "\\Domain\\Interfaces"
+  ],
+  "SelectedNode": "\\API\\Extension\\SwaggerExtension.cs",
+  "PreviewInSolutionExplorer": false
+}

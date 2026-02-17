@@ -1,0 +1,323 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\LENOVO_ADDINN\\Downloads\\Projet\\Projet\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5A081859-EA41-44B6-B799-CF84F0C4EE2E}|Domain\\Domain.csproj|c:\\users\\lenovo_addinn\\downloads\\projet\\projet\\domain\\entities\\zone.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A081859-EA41-44B6-B799-CF84F0C4EE2E}|Domain\\Domain.csproj|solutionrelative:domain\\entities\\zone.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A081859-EA41-44B6-B799-CF84F0C4EE2E}|Domain\\Domain.csproj|c:\\users\\lenovo_addinn\\downloads\\projet\\projet\\domain\\entities\\webhooklog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A081859-EA41-44B6-B799-CF84F0C4EE2E}|Domain\\Domain.csproj|solutionrelative:domain\\entities\\webhooklog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A081859-EA41-44B6-B799-CF84F0C4EE2E}|Domain\\Domain.csproj|c:\\users\\lenovo_addinn\\downloads\\projet\\projet\\domain\\entities\\webhookconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A081859-EA41-44B6-B799-CF84F0C4EE2E}|Domain\\Domain.csproj|solutionrelative:domain\\entities\\webhookconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A081859-EA41-44B6-B799-CF84F0C4EE2E}|Domain\\Domain.csproj|c:\\users\\lenovo_addinn\\downloads\\projet\\projet\\domain\\entities\\apikey.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A081859-EA41-44B6-B799-CF84F0C4EE2E}|Domain\\Domain.csproj|solutionrelative:domain\\entities\\apikey.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A081859-EA41-44B6-B799-CF84F0C4EE2E}|Domain\\Domain.csproj|c:\\users\\lenovo_addinn\\downloads\\projet\\projet\\domain\\valueobjects\\valueobjects.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A081859-EA41-44B6-B799-CF84F0C4EE2E}|Domain\\Domain.csproj|solutionrelative:domain\\valueobjects\\valueobjects.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A081859-EA41-44B6-B799-CF84F0C4EE2E}|Domain\\Domain.csproj|c:\\users\\lenovo_addinn\\downloads\\projet\\projet\\domain\\entities\\activitylog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A081859-EA41-44B6-B799-CF84F0C4EE2E}|Domain\\Domain.csproj|solutionrelative:domain\\entities\\activitylog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11ABDD86-2ACD-474F-999E-FA031E1EC47C}|Persistance\\Persistance.csproj|c:\\users\\lenovo_addinn\\downloads\\projet\\projet\\persistance\\data\\cleanarchitecturcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11ABDD86-2ACD-474F-999E-FA031E1EC47C}|Persistance\\Persistance.csproj|solutionrelative:persistance\\data\\cleanarchitecturcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A081859-EA41-44B6-B799-CF84F0C4EE2E}|Domain\\Domain.csproj|c:\\users\\lenovo_addinn\\downloads\\projet\\projet\\domain\\enums\\userrole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A081859-EA41-44B6-B799-CF84F0C4EE2E}|Domain\\Domain.csproj|solutionrelative:domain\\enums\\userrole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A081859-EA41-44B6-B799-CF84F0C4EE2E}|Domain\\Domain.csproj|c:\\users\\lenovo_addinn\\downloads\\projet\\projet\\domain\\enums\\transportmode.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A081859-EA41-44B6-B799-CF84F0C4EE2E}|Domain\\Domain.csproj|solutionrelative:domain\\enums\\transportmode.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A081859-EA41-44B6-B799-CF84F0C4EE2E}|Domain\\Domain.csproj|c:\\users\\lenovo_addinn\\downloads\\projet\\projet\\domain\\enums\\contracttype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A081859-EA41-44B6-B799-CF84F0C4EE2E}|Domain\\Domain.csproj|solutionrelative:domain\\enums\\contracttype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A081859-EA41-44B6-B799-CF84F0C4EE2E}|Domain\\Domain.csproj|c:\\users\\lenovo_addinn\\downloads\\projet\\projet\\domain\\enums\\shipmentstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A081859-EA41-44B6-B799-CF84F0C4EE2E}|Domain\\Domain.csproj|solutionrelative:domain\\enums\\shipmentstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A081859-EA41-44B6-B799-CF84F0C4EE2E}|Domain\\Domain.csproj|c:\\users\\lenovo_addinn\\downloads\\projet\\projet\\domain\\enums\\paymentmethod.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A081859-EA41-44B6-B799-CF84F0C4EE2E}|Domain\\Domain.csproj|solutionrelative:domain\\enums\\paymentmethod.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A081859-EA41-44B6-B799-CF84F0C4EE2E}|Domain\\Domain.csproj|c:\\users\\lenovo_addinn\\downloads\\projet\\projet\\domain\\enums\\invoicestatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A081859-EA41-44B6-B799-CF84F0C4EE2E}|Domain\\Domain.csproj|solutionrelative:domain\\enums\\invoicestatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A081859-EA41-44B6-B799-CF84F0C4EE2E}|Domain\\Domain.csproj|c:\\users\\lenovo_addinn\\downloads\\projet\\projet\\domain\\enums\\invoicelinetype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A081859-EA41-44B6-B799-CF84F0C4EE2E}|Domain\\Domain.csproj|solutionrelative:domain\\enums\\invoicelinetype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A081859-EA41-44B6-B799-CF84F0C4EE2E}|Domain\\Domain.csproj|c:\\users\\lenovo_addinn\\downloads\\projet\\projet\\domain\\enums\\calculationtype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A081859-EA41-44B6-B799-CF84F0C4EE2E}|Domain\\Domain.csproj|solutionrelative:domain\\enums\\calculationtype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 12,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:133:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:134:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:139:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:137:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:142:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:141:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:143:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:144:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Zone.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO_ADDINN\\Downloads\\Projet\\Projet\\Domain\\Entities\\Zone.cs",
+              "RelativeDocumentMoniker": "Domain\\Entities\\Zone.cs",
+              "ToolTip": "C:\\Users\\LENOVO_ADDINN\\Downloads\\Projet\\Projet\\Domain\\Entities\\Zone.cs",
+              "RelativeToolTip": "Domain\\Entities\\Zone.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-17T08:29:58.539Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "WebhookLog.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO_ADDINN\\Downloads\\Projet\\Projet\\Domain\\Entities\\WebhookLog.cs",
+              "RelativeDocumentMoniker": "Domain\\Entities\\WebhookLog.cs",
+              "ToolTip": "C:\\Users\\LENOVO_ADDINN\\Downloads\\Projet\\Projet\\Domain\\Entities\\WebhookLog.cs",
+              "RelativeToolTip": "Domain\\Entities\\WebhookLog.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAA4wBgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-17T08:29:33.697Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ValueObjects.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO_ADDINN\\Downloads\\Projet\\Projet\\Domain\\ValueObjects\\ValueObjects.cs",
+              "RelativeDocumentMoniker": "Domain\\ValueObjects\\ValueObjects.cs",
+              "ToolTip": "C:\\Users\\LENOVO_ADDINN\\Downloads\\Projet\\Projet\\Domain\\ValueObjects\\ValueObjects.cs",
+              "RelativeToolTip": "Domain\\ValueObjects\\ValueObjects.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-17T08:29:03.572Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ApiKey.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO_ADDINN\\Downloads\\Projet\\Projet\\Domain\\Entities\\ApiKey.cs",
+              "RelativeDocumentMoniker": "Domain\\Entities\\ApiKey.cs",
+              "ToolTip": "C:\\Users\\LENOVO_ADDINN\\Downloads\\Projet\\Projet\\Domain\\Entities\\ApiKey.cs",
+              "RelativeToolTip": "Domain\\Entities\\ApiKey.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-17T08:28:47.911Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ActivityLog.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO_ADDINN\\Downloads\\Projet\\Projet\\Domain\\Entities\\ActivityLog.cs",
+              "RelativeDocumentMoniker": "Domain\\Entities\\ActivityLog.cs",
+              "ToolTip": "C:\\Users\\LENOVO_ADDINN\\Downloads\\Projet\\Projet\\Domain\\Entities\\ActivityLog.cs",
+              "RelativeToolTip": "Domain\\Entities\\ActivityLog.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-17T08:18:01.294Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "WebhookConfig.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO_ADDINN\\Downloads\\Projet\\Projet\\Domain\\Entities\\WebhookConfig.cs",
+              "RelativeDocumentMoniker": "Domain\\Entities\\WebhookConfig.cs",
+              "ToolTip": "C:\\Users\\LENOVO_ADDINN\\Downloads\\Projet\\Projet\\Domain\\Entities\\WebhookConfig.cs",
+              "RelativeToolTip": "Domain\\Entities\\WebhookConfig.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAA4wB0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-17T08:06:35.92Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CleanArchitecturContext.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO_ADDINN\\Downloads\\Projet\\Projet\\Persistance\\Data\\CleanArchitecturContext.cs",
+              "RelativeDocumentMoniker": "Persistance\\Data\\CleanArchitecturContext.cs",
+              "ToolTip": "C:\\Users\\LENOVO_ADDINN\\Downloads\\Projet\\Projet\\Persistance\\Data\\CleanArchitecturContext.cs",
+              "RelativeToolTip": "Persistance\\Data\\CleanArchitecturContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAABTAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T16:48:07.293Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "UserRole.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO_ADDINN\\Downloads\\Projet\\Projet\\Domain\\Enums\\UserRole.cs",
+              "RelativeDocumentMoniker": "Domain\\Enums\\UserRole.cs",
+              "ToolTip": "C:\\Users\\LENOVO_ADDINN\\Downloads\\Projet\\Projet\\Domain\\Enums\\UserRole.cs",
+              "RelativeToolTip": "Domain\\Enums\\UserRole.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T16:47:55.785Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "TransportMode.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO_ADDINN\\Downloads\\Projet\\Projet\\Domain\\Enums\\TransportMode.cs",
+              "RelativeDocumentMoniker": "Domain\\Enums\\TransportMode.cs",
+              "ToolTip": "C:\\Users\\LENOVO_ADDINN\\Downloads\\Projet\\Projet\\Domain\\Enums\\TransportMode.cs",
+              "RelativeToolTip": "Domain\\Enums\\TransportMode.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T16:47:54.666Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ShipmentStatus.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO_ADDINN\\Downloads\\Projet\\Projet\\Domain\\Enums\\ShipmentStatus.cs",
+              "RelativeDocumentMoniker": "Domain\\Enums\\ShipmentStatus.cs",
+              "ToolTip": "C:\\Users\\LENOVO_ADDINN\\Downloads\\Projet\\Projet\\Domain\\Enums\\ShipmentStatus.cs",
+              "RelativeToolTip": "Domain\\Enums\\ShipmentStatus.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T16:47:47.409Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "PaymentMethod.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO_ADDINN\\Downloads\\Projet\\Projet\\Domain\\Enums\\PaymentMethod.cs",
+              "RelativeDocumentMoniker": "Domain\\Enums\\PaymentMethod.cs",
+              "ToolTip": "C:\\Users\\LENOVO_ADDINN\\Downloads\\Projet\\Projet\\Domain\\Enums\\PaymentMethod.cs",
+              "RelativeToolTip": "Domain\\Enums\\PaymentMethod.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T16:47:45.71Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "InvoiceStatus.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO_ADDINN\\Downloads\\Projet\\Projet\\Domain\\Enums\\InvoiceStatus.cs",
+              "RelativeDocumentMoniker": "Domain\\Enums\\InvoiceStatus.cs",
+              "ToolTip": "C:\\Users\\LENOVO_ADDINN\\Downloads\\Projet\\Projet\\Domain\\Enums\\InvoiceStatus.cs",
+              "RelativeToolTip": "Domain\\Enums\\InvoiceStatus.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T16:47:41.436Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "InvoiceLineType.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO_ADDINN\\Downloads\\Projet\\Projet\\Domain\\Enums\\InvoiceLineType.cs",
+              "RelativeDocumentMoniker": "Domain\\Enums\\InvoiceLineType.cs",
+              "ToolTip": "C:\\Users\\LENOVO_ADDINN\\Downloads\\Projet\\Projet\\Domain\\Enums\\InvoiceLineType.cs",
+              "RelativeToolTip": "Domain\\Enums\\InvoiceLineType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T16:47:39.959Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ContractType.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO_ADDINN\\Downloads\\Projet\\Projet\\Domain\\Enums\\ContractType.cs",
+              "RelativeDocumentMoniker": "Domain\\Enums\\ContractType.cs",
+              "ToolTip": "C:\\Users\\LENOVO_ADDINN\\Downloads\\Projet\\Projet\\Domain\\Enums\\ContractType.cs",
+              "RelativeToolTip": "Domain\\Enums\\ContractType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T16:47:37.576Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "CalculationType.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO_ADDINN\\Downloads\\Projet\\Projet\\Domain\\Enums\\CalculationType.cs",
+              "RelativeDocumentMoniker": "Domain\\Enums\\CalculationType.cs",
+              "ToolTip": "C:\\Users\\LENOVO_ADDINN\\Downloads\\Projet\\Projet\\Domain\\Enums\\CalculationType.cs",
+              "RelativeToolTip": "Domain\\Enums\\CalculationType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T16:47:35.638Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
